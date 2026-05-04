@@ -7,11 +7,11 @@ class Settings(BaseSettings):
     PROJECT_NAME: str = "BeanDetect AI"
 
     # Database Settings
-    DATABASE_HOST: str = "dev-beans-production-db.postgres.database.azure.com"
+    DATABASE_HOST: str = ""
     DATABASE_PORT: int = 5432
-    DATABASE_NAME: str = "dev_beans_azure_db"  # nombre de la BD
-    DATABASE_USER: str = "useradmin"  # nombre de usuario
-    DATABASE_PASSWORD: str = "dev-beans-1234"
+    DATABASE_NAME: str = ""  # nombre de la BD
+    DATABASE_USER: str = ""  # nombre de usuario
+    DATABASE_PASSWORD: str = ""
 
     # Security
     SECRET_KEY: str = "your-secret-key-here-change-in-production"

@@ -18,7 +18,7 @@ requests~=2.32.5
 cloudinary==1.44.0
 
 # ========================================
-# Dependencias ML - Comentadas para Phase 1
+# Dependencias ML
 # ========================================
 numpy~=2.2.6
 joblib~=1.5.2

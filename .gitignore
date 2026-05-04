@@ -102,6 +102,8 @@ celerybeat.pid
 
 # Environments
 .env
+production_bean-detect-ai-api-platform.yml
+ml_training_context
 .venv
 env/
 venv/

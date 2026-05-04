@@ -20,11 +20,6 @@ from traceability_certification.interfaces.rest.controllers.certification_contro
 
 
 # Backend configuration
-BACKEND_URL = os.environ.get(
-    "BACKEND_URL",
-    "https://bean-detect-ai-api-platform.azurewebsites.net"
-)
-
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     """Eventos de inicio y cierre del ciclo de vida de la aplicación"""
@@ -83,7 +78,6 @@ async def root():
         "service": "BeanDetect AI API",
         "version": "1.0.0",
         "status": "running",
-        "backend": BACKEND_URL,
         "docs": "/docs",
         "re-docs": "/redoc"
     }
